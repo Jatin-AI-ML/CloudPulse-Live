@@ -1,0 +1,5 @@
+{"timestamp": "2025-07-01T00:00:00", "user_id": "user_1", "cpu_usage": 18.88, "memory_usage": 43.19, "disk_io": 11.4, "network_io": 6.01, "workload_type": "Database_Query"}
+{"timestamp": "2025-07-01T00:01:00", "user_id": "user_1", "cpu_usage": 25.31, "memory_usage": 45.43, "disk_io": 7.68, "network_io": 17.67, "workload_type": "Video_Streaming"}
+{"timestamp": "2025-07-01T00:02:00", "user_id": "user_1", "cpu_usage": 3.87, "memory_usage": 49.5, "disk_io": 14.08, "network_io": 3.48, "workload_type": "Database_Query"}
+{"timestamp": "2025-07-01T00:03:00", "user_id": "user_1", "cpu_usage": 20.92, "memory_usage": 25.88, "disk_io": 17.33, "network_io": 4.77, "workload_type": "Web_Service"}
+{"timestamp": "2025-07-01T00:04:00", "user_id": "user_1", "cpu_usage": 55.59, "memory_usage": 43.94, "disk_io": 10.61, "network_io": 4.48, "workload_type": "Web_Service"}

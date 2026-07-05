@@ -1,0 +1,6 @@
+[server]
+headless = true
+port = 3001
+
+[browser]
+gatherUsageStats = false

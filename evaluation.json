@@ -1,0 +1,70 @@
+{
+  "best_model": "supervised_classifier",
+  "supervised_classifier": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "false_positive_rate": 0.0,
+    "tn": 1987,
+    "fp": 0,
+    "fn": 0,
+    "tp": 173
+  },
+  "supervised_classifier_validation": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "false_positive_rate": 0.0,
+    "tn": 1990,
+    "fp": 0,
+    "fn": 0,
+    "tp": 180
+  },
+  "isolation_forest": {
+    "precision": 0.28544776119402987,
+    "recall": 0.884393063583815,
+    "f1_score": 0.4315937940761636,
+    "false_positive_rate": 0.19275289380976346,
+    "tn": 1604,
+    "fp": 383,
+    "fn": 20,
+    "tp": 153
+  },
+  "lstm_autoencoder": {
+    "precision": 0.0814207650273224,
+    "recall": 1.0,
+    "f1_score": 0.1505811015664477,
+    "false_positive_rate": 0.9767576990122022,
+    "tn": 40,
+    "fp": 1681,
+    "fn": 0,
+    "tp": 149
+  },
+  "ensemble_and_sequences": {
+    "precision": 0.2936170212765957,
+    "recall": 0.9261744966442953,
+    "f1_score": 0.4458804523424879,
+    "false_positive_rate": 0.19291109819872168,
+    "tn": 1389,
+    "fp": 332,
+    "fn": 11,
+    "tp": 138
+  },
+  "ensemble_or_sequences": {
+    "precision": 0.08119891008174387,
+    "recall": 1.0,
+    "f1_score": 0.1502016129032258,
+    "false_positive_rate": 0.979662986635677,
+    "tn": 35,
+    "fp": 1686,
+    "fn": 0,
+    "tp": 149
+  },
+  "rows": 14400,
+  "training": {
+    "epochs": 25,
+    "batch_size": 32,
+    "window_size": 30,
+    "latent_dim": 64
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "window_size": 30,
+  "scaled_feature_columns": [
+    "scaled_feat_CPU_Usage",
+    "scaled_feat_Memory_Usage",
+    "scaled_feat_Disk_IO",
+    "scaled_feat_Network_IO",
+    "scaled_feat_Hour",
+    "scaled_feat_Minute",
+    "scaled_feat_DayOfWeek",
+    "scaled_feat_IsWeekend",
+    "scaled_workload_Backup",
+    "scaled_workload_Crypto_Mining",
+    "scaled_workload_Database_Query",
+    "scaled_workload_Video_Streaming",
+    "scaled_workload_Web_Service"
+  ],
+  "threshold": 0.473145067691803,
+  "threshold_method": "validation_pr_f1"
+}
